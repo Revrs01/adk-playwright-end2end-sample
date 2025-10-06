@@ -1,2 +1,0 @@
-2025-10-06 21:34:40,447 [INFO] Model model='ollama_chat/qwen3:30b' llm_client=<google.adk.models.lite_llm.LiteLLMClient object at 0x1029f6e40> is used.
-2025-10-06 21:34:40,448 [ERROR] An error occurred: Either app or both app_name and agent must be provided.

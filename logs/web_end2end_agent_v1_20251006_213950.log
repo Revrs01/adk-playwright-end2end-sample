@@ -1,7 +1,0 @@
-2025-10-06 21:39:50,051 [INFO] Model gemini-2.0-flash is used.
-2025-10-06 21:39:52,130 [INFO] [Callback] Before tool call for tool 'browser_navigate' in agent 'web_end2end_agent_v1' with args '{'url': 'https://www.rakuten.co.jp'}'
-2025-10-06 21:39:56,417 [INFO] [Callback] Before tool call for tool 'browser_hover' in agent 'web_end2end_agent_v1' with args '{'element': '買い物かご', 'ref': 'e66'}'
-2025-10-06 21:39:59,545 [INFO] [Callback] Before tool call for tool 'browser_click' in agent 'web_end2end_agent_v1' with args '{'element': '楽天会員登録(無料)', 'ref': 'e103'}'
-2025-10-06 21:40:04,811 [INFO] [Callback] Before tool call for tool 'browser_fill_form' in agent 'web_end2end_agent_v1' with args '{'fields': [{'ref': 'e21', 'type': 'textbox', 'name': 'Email', 'value': 'test@example.com'}, {'ref': 'e31', 'value': 'test@example.com', 'name': 'Re-enter email', 'type': 'textbox'}, {'value': 'password123', 'name': 'Password', 'ref': 'e70', 'type': 'textbox'}, {'value': 'password123', 'name': 'Re-enter password', 'ref': 'e87', 'type': 'textbox'}, {'name': 'First name', 'type': 'textbox', 'ref': 'e112', 'value': 'John'}, {'value': 'Doe', 'type': 'textbox', 'name': 'Last name', 'ref': 'e122'}]}'
-2025-10-06 21:40:06,928 [INFO] [Callback] Before tool call for tool 'browser_click' in agent 'web_end2end_agent_v1' with args '{'ref': 'e161', 'element': 'Continue to confirmation page'}'
-2025-10-06 21:40:09,811 [ERROR] An error occurred: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}

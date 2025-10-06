@@ -1,4 +1,0 @@
-2025-10-06 20:04:54,770 [INFO] Model model='ollama_chat/qwen3-32768ctx:30b' llm_client=<google.adk.models.lite_llm.LiteLLMClient object at 0x1025fc410> is used.
-2025-10-06 20:04:56,576 [INFO] [Callback] Before tool call for tool 'browser_install' in agent 'web_end2end_agent_v1' with args '{}'
-2025-10-06 20:04:57,806 [INFO] [Callback] Before tool call for tool 'browser_navigate' in agent 'web_end2end_agent_v1' with args '{'url': 'https://www.rakuten.co.jp'}'
-2025-10-06 20:05:31,548 [ERROR] An error occurred: litellm.APIConnectionError: Ollama_chatException - {"error":"model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details"}
