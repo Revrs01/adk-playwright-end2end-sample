@@ -1,0 +1,8 @@
+2025-10-06 20:08:51,650 [INFO] Model model='ollama_chat/qwen3-32768ctx:30b' llm_client=<google.adk.models.lite_llm.LiteLLMClient object at 0x1386a1b20> is used.
+2025-10-06 20:08:53,641 [INFO] [Callback] Before tool call for tool 'browser_install' in agent 'web_end2end_agent_v1' with args '{}'
+2025-10-06 20:08:54,951 [INFO] [Callback] Before tool call for tool 'browser_navigate' in agent 'web_end2end_agent_v1' with args '{'url': 'https://www.google.com'}'
+2025-10-06 20:08:59,086 [INFO] [Callback] Before tool call for tool 'browser_type' in agent 'web_end2end_agent_v1' with args '{'element': 'search box', 'ref': 'e47', 'text': 'Python 3.13'}'
+2025-10-06 20:09:01,256 [INFO] [Callback] Before tool call for tool 'browser_press_key' in agent 'web_end2end_agent_v1' with args '{'key': 'Enter'}'
+2025-10-06 20:09:02,546 [INFO] [Callback] Before tool call for tool 'browser_wait_for' in agent 'web_end2end_agent_v1' with args '{'text': 'Python 3.13'}'
+2025-10-06 20:09:21,978 [INFO] [Callback] Before tool call for tool 'browser_click' in agent 'web_end2end_agent_v1' with args '{'element': "link 'Python Release Python 3.13.0'", 'ref': 'e152'}'
+2025-10-06 20:09:32,173 [ERROR] An error occurred: litellm.APIConnectionError: Ollama_chatException - {"error":"model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details"}

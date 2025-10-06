@@ -1,0 +1,31 @@
+2025-10-06 18:12:52,047 [INFO] Model gemini-2.0-flash is used.
+2025-10-06 18:12:54,033 [INFO] [Callback] Before tool call for tool 'browser_navigate' in agent 'web_end2end_agent_v1' with args '{'url': 'https://www.google.com'}'
+2025-10-06 18:12:57,283 [INFO] [Callback] Before tool call for tool 'browser_type' in agent 'web_end2end_agent_v1' with args '{'ref': 'e47', 'submit': True, 'text': 'Python 3.13', 'element': '搜尋'}'
+2025-10-06 18:12:59,901 [INFO] [Callback] Before tool call for tool 'browser_click' in agent 'web_end2end_agent_v1' with args '{'element': 'Python Release Python 3.13.0 Python.org https://www.python.org › downloads', 'ref': 'e152'}'
+2025-10-06 18:13:03,621 [INFO] event: content=Content(
+  parts=[
+    Part(
+      text="""Python 3.13.0 is the newest major release of the Python programming language, featuring new features and optimizations compared to Python 3.12. Key additions include an improved interactive interpreter, an experimental free-threaded build mode, and a preliminary JIT compiler. Several deprecated modules have been removed, and there are also typing-related enhancements. It is the stable release as of October 7, 2024.
+"""
+    ),
+  ],
+  role='model'
+) grounding_metadata=None partial=None turn_complete=None finish_reason=<FinishReason.STOP: 'STOP'> error_code=None error_message=None interrupted=None custom_metadata=None usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=89,
+  candidates_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=89
+    ),
+  ],
+  prompt_token_count=28532,
+  prompt_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=28532
+    ),
+  ],
+  total_token_count=28621
+) live_session_resumption_update=None input_transcription=None output_transcription=None avg_logprobs=-0.08202631553907073 logprobs_result=None cache_metadata=None invocation_id='e-460147e9-e7b0-40c0-8fc5-d6db26c6dd40' author='web_end2end_agent_v1' actions=EventActions(skip_summarization=None, state_delta={}, artifact_delta={}, transfer_to_agent=None, escalate=None, requested_auth_configs={}, requested_tool_confirmations={}, compaction=None) long_running_tool_ids=None branch=None id='c4c239ea-1dcd-40c4-9f49-80355330e6f5' timestamp=1759745581.47867
+2025-10-06 18:13:03,622 [INFO] <<< Agent Response: Python 3.13.0 is the newest major release of the Python programming language, featuring new features and optimizations compared to Python 3.12. Key additions include an improved interactive interpreter, an experimental free-threaded build mode, and a preliminary JIT compiler. Several deprecated modules have been removed, and there are also typing-related enhancements. It is the stable release as of October 7, 2024.
+

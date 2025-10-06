@@ -1,0 +1,14 @@
+2025-10-06 19:29:04,023 [INFO] Model model='ollama_chat/qwen2.5vl:32b' llm_client=<google.adk.models.lite_llm.LiteLLMClient object at 0x10560aed0> is used.
+2025-10-06 19:29:13,614 [INFO] event: content=Content(
+  parts=[
+    Part(
+      text='{"name": "browser_install", "arguments": {}}'
+    ),
+  ],
+  role='model'
+) grounding_metadata=None partial=False turn_complete=None finish_reason=None error_code=None error_message=None interrupted=None custom_metadata=None usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=13,
+  prompt_token_count=2593,
+  total_token_count=2606
+) live_session_resumption_update=None input_transcription=None output_transcription=None avg_logprobs=None logprobs_result=None cache_metadata=None invocation_id='e-b8b136f0-004f-47b9-855d-f682475454ab' author='web_end2end_agent_v1' actions=EventActions(skip_summarization=None, state_delta={}, artifact_delta={}, transfer_to_agent=None, escalate=None, requested_auth_configs={}, requested_tool_confirmations={}, compaction=None) long_running_tool_ids=None branch=None id='4a7a0c05-b668-474d-90fc-c0ca87146687' timestamp=1759750145.073795
+2025-10-06 19:29:13,614 [INFO] <<< Agent Response: {"name": "browser_install", "arguments": {}}

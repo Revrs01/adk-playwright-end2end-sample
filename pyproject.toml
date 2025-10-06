@@ -1,0 +1,9 @@
+[project]
+name = "tryout-adk"
+version = "0.1.0"
+description = "This project is for trying out what ADK is doing"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk>=1.15.1",
+    "litellm>=1.77.7",
+]

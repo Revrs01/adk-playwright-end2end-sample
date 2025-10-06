@@ -1,0 +1,7 @@
+2025-10-06 20:08:08,497 [INFO] Model model='ollama_chat/qwen3-32768ctx:30b' llm_client=<google.adk.models.lite_llm.LiteLLMClient object at 0x102d17a40> is used.
+2025-10-06 20:08:21,233 [INFO] [Callback] Before tool call for tool 'browser_install' in agent 'web_end2end_agent_v1' with args '{}'
+2025-10-06 20:08:22,567 [INFO] [Callback] Before tool call for tool 'browser_navigate' in agent 'web_end2end_agent_v1' with args '{'url': 'https://www.google.com'}'
+2025-10-06 20:08:27,036 [INFO] [Callback] Before tool call for tool 'browser_type' in agent 'web_end2end_agent_v1' with args '{'element': 'search box', 'ref': 'e47', 'text': 'Python 3.13'}'
+2025-10-06 20:08:29,270 [INFO] [Callback] Before tool call for tool 'browser_press_key' in agent 'web_end2end_agent_v1' with args '{'key': 'Enter'}'
+2025-10-06 20:08:30,378 [INFO] [Callback] Before tool call for tool 'browser_wait_for' in agent 'web_end2end_agent_v1' with args '{'text': 'Google'}'
+2025-10-06 20:08:35,578 [ERROR] An error occurred: Timed out while waiting for response to ClientRequest. Waited 5.0 seconds.
