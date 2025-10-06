@@ -14,7 +14,7 @@ class LoggerConfig:
 
     def __init__(self,
                  logger_name: str,
-                 log_dir: Optional[str] = os.path.join(os.path.abspath(".."), "logs"),
+                 log_dir: Optional[str] = os.path.join(os.path.abspath("."), "logs"),
                  log_filename: Optional[str] = f"{os.getenv("APP_NAME")}_{APP_START_TIMESTAMP}.log",
                  log_mode: str = "a"
                  ) -> None:
