@@ -18,8 +18,8 @@ This project demonstrates the use of the Agent Development Kit (ADK) to build an
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd tryout-adk
+git clone git@github.com:Revrs01/adk-playwright-end2end-sample.git
+cd adk-playwright-end2end-sample
 ```
 ### 2. Install Dependencies
 ```
